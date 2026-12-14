@@ -184,9 +184,15 @@ Helps learners explore career directions and learning opportunities.
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Pragadeeshwari02&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38BDF8&line=1D4ED8&point_color=ffffff&area=true" width="100%" alt="Contribution activity graph"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://raw.githubusercontent.com/Pragadeeshwari02/Pragadeeshwari02/output/github-contribution-snake-dark.svg" width="100%" alt="Contribution snake"/>
+### 🐍 My Code Serpent — feeding on commits daily
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pragadeeshwari02/Pragadeeshwari02/output/github-contribution-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pragadeeshwari02/Pragadeeshwari02/output/github-contribution-snake.svg">
+  <img alt="Neon Serpent contribution snake" src="https://raw.githubusercontent.com/Pragadeeshwari02/Pragadeeshwari02/output/github-contribution-snake-dark.svg" width="100%">
+</picture>
 
 </div>
 
